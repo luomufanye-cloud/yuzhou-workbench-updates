@@ -1,11 +1,12 @@
 {
-  "version": "2.3.0",
-  "tag": "v2.3.0",
+  "version": "2.4.0",
+  "tag": "v2.4.0",
   "publishedAt": "2026-12-18",
-  "title": "宇宙第一工作台 v2.3.0",
-  "notes": "新增启动自动检查更新与设置页更新面板；检查只读取本公开清单，不含任何个人数据。",
-  "releaseUrl": "https://github.com/luomufanye-cloud/yuzhouwudidiyigongzuotai/releases/tag/v2.3.0",
-  "downloadUrl": "https://github.com/luomufanye-cloud/yuzhouwudidiyigongzuotai/releases/download/v2.3.0/YuzhouWorkbench-Setup-2.3.0.exe",
-  "assetName": "YuzhouWorkbench-Setup-2.3.0.exe",
-  "note": "下载链接指向私有仓库 Release，需在浏览器登录 GitHub 账号后下载。"
+  "title": "宇宙第一工作台 v2.4.0",
+  "notes": "更新升级为应用内下载并安装：带进度条、可取消，下载完成后自动启动安装并关闭应用。",
+  "releaseUrl": "https://github.com/luomufanye-cloud/yuzhouwudidiyigongzuotai/releases/tag/v2.4.0",
+  "downloadUrl": "https://github.com/luomufanye-cloud/yuzhou-workbench-updates/releases/download/v2.4.0/YuzhouWorkbench-Setup-2.4.0.exe",
+  "assetName": "YuzhouWorkbench-Setup-2.4.0.exe",
+  "inAppInstall": true,
+  "note": "安装包镜像在公开仓库，供桌面版应用内匿名下载；主仓库仍为私有。"
 }
