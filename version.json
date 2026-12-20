@@ -1,12 +1,12 @@
 {
-  "version": "2.4.0",
-  "tag": "v2.4.0",
-  "publishedAt": "2026-12-18",
-  "title": "宇宙第一工作台 v2.4.0",
-  "notes": "更新升级为应用内下载并安装：带进度条、可取消，下载完成后自动启动安装并关闭应用。",
-  "releaseUrl": "https://github.com/luomufanye-cloud/yuzhouwudidiyigongzuotai/releases/tag/v2.4.0",
-  "downloadUrl": "https://github.com/luomufanye-cloud/yuzhou-workbench-updates/releases/download/v2.4.0/YuzhouWorkbench-Setup-2.4.0.exe",
-  "assetName": "YuzhouWorkbench-Setup-2.4.0.exe",
+  "version": "2.5.0",
+  "tag": "v2.5.0",
+  "publishedAt": "2026-12-19",
+  "title": "宇宙第一工作台 v2.5.0",
+  "notes": "新增每日推送：每天定时汇总 AIHOT 日报 / 热点 / 全网热点 / 低粉爆文 / Substack / 自定义 RSS，生成公众号选题简报；支持桌面通知、企业微信 / 钉钉 / 飞书 / Bark / Server酱推送、开机自启后台待命；写作台新增一键转送排版 / 复核 / 去AI味 / 配图。",
+  "releaseUrl": "https://github.com/luomufanye-cloud/yuzhouwudidiyigongzuotai/releases/tag/v2.5.0",
+  "downloadUrl": "https://github.com/luomufanye-cloud/yuzhou-workbench-updates/releases/download/v2.5.0/YuzhouWorkbench-Setup-2.5.0.exe",
+  "assetName": "YuzhouWorkbench-Setup-2.5.0.exe",
   "inAppInstall": true,
   "note": "安装包镜像在公开仓库，供桌面版应用内匿名下载；主仓库仍为私有。"
 }
